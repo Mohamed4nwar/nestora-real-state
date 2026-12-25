@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nestora Real Estate — React Front-End
 
 A responsive real-estate company website built with React, Vite, and plain CSS.
@@ -37,3 +38,7 @@ npm run preview
 - The enquiry form is front-end only. Connect its submit handler to your CRM, backend API, or email service before accepting real enquiries.
 - Update the sample phone number and `hello@nestora.example` email address.
 - Review legal, privacy, and accessibility requirements before publishing.
+=======
+# nestora-real-state
+demo website for a real-state company
+>>>>>>> c8a0a28f1a2c793596dc941c8b8eae789915713b
